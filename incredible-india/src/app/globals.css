@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf6ef;
+  --foreground: #111827;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-saffron: #ef682f;
+  --color-brand-amber: #fbbf24;
+  --color-brand-emerald: #0e9f6e;
+  --color-brand-indigo: #3730a3;
+  --color-brand-sand: #f0e7d8;
+  --color-brand-slate: #1f2937;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-display);
+}
+
+body {
+  background: radial-gradient(circle at top left, #fdf2f8 0%, #faf6ef 45%, #f2f5f9 100%);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.section-wrapper {
+  @apply mx-auto max-w-6xl px-6 py-16 md:px-12;
+}
+
+.section-heading {
+  @apply text-sm font-semibold uppercase tracking-[0.35em] text-slate-500;
+}
+
+.gradient-divider {
+  background: linear-gradient(90deg, rgba(239, 104, 47, 0.4), rgba(14, 159, 110, 0.4));
+  height: 1px;
+  width: 100%;
+}
